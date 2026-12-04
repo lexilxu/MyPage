@@ -2,6 +2,11 @@
 //
 // Styles for managing the structural hierarchy of the site.
 
+.container,
+.content {
+  background-color: var(--body-bg);
+}
+
 .container {
   padding: 0;
   margin: 0;

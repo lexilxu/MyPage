@@ -31,7 +31,8 @@
   --body-line-height: 1.5;
   --body-color: var(--gray-800);
   --body-bg: #fff;
-  color-scheme: light;
+  color-scheme: only light;
+  background-color: var(--body-bg);
 
   --text-font: Times, "Times New Roman", "Free Serif", "Noto Serif", TimesNewRomanPSMT, "Droid Serif";
 
