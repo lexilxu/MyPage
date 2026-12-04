@@ -10,10 +10,8 @@
   }
 
   function scroll() {
-    console.log('scroll');
-    window.scrollTo({
-      left: 0, 
-      top: window.innerHeight,
+    document.querySelector('main').scrollIntoView({
+      block: 'start',
       behavior: 'smooth'
     });
     sessionStorage.removeItem('forceCheckScroll');

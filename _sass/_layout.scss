@@ -40,15 +40,21 @@ footer {
 }
 
 @media (min-width: $md-width) {
+  .container {
+    --sidebar-width: 250px;
+  }
+
   .content {
     padding-top: var(--spacer-3);
     padding-left: var(--spacer-3);
     padding-right: var(--spacer-3);
-    margin-left: 25%;
+    margin-left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
   }
 
   .sidebar-left {
     position: fixed;
+    width: var(--sidebar-width);
     top: 0;
     bottom: 0;
     overflow-y: auto;
@@ -73,8 +79,3 @@ footer {
   }
 }
 
-@media (min-width: $md-width) and (max-width: $lg-width) {
-  .content {
-    width: 75%;
-  }
-}
