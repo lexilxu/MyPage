@@ -18,7 +18,7 @@
   height: auto;
   border-radius: 50%;
   display: block;
-  border: 2x solid #ffdd1a;
+  border: 1px solid var(--border-color);
   margin-right: auto;
   margin-left: auto;
 }
@@ -59,12 +59,11 @@
   color: inherit;
   letter-spacing: 0.05em;
   font-size: 90%;
-  border-bottom: 2px solid;
-  border-color: inherit;
 
   &:hover,
   &:focus {
     color: var(--link-hover-color);
+    text-decoration: underline;
   }
 }
 
@@ -84,7 +83,24 @@
   }
 }
 
-@media (max-width: $md-width) {
+@media (max-width: ($md-width - .001rem)) {
+  .navigation-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: var(--spacer);
+    row-gap: .4rem;
+    margin: var(--spacer) 0;
+  }
+
+  .navigation-item {
+    margin: 0;
+  }
+
+  .social {
+    margin-top: var(--spacer);
+  }
+
   .avatar-image {
     width: 15%;
   }

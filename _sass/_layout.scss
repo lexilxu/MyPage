@@ -26,7 +26,7 @@
   display: flex;
   padding: var(--spacer);
   background: center / cover;
-  height: 100vh;
+  border-bottom: 1px solid var(--border-color);
 }
 
 footer {
@@ -46,6 +46,9 @@ footer {
     position: fixed;
     top: 0;
     bottom: 0;
+    overflow-y: auto;
+    border-bottom: 0;
+    border-right: 1px solid var(--border-color);
   }
 
   .home-header {

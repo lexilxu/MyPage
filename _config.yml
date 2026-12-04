@@ -5,7 +5,8 @@ url: https://lexilxu.github.io/MyPage/
 avatar: /profile.JPG
 paginate: 5
 permalink:  pretty
-cover_image: bluebg.jpg
+cover_bg_color: '#f1f5f7'
+cover_color: '#263c48'
 
 # Gems
 plugins:

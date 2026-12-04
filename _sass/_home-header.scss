@@ -6,7 +6,9 @@
   width: 100%;
   height: 100%;
 
-  -webkit-box-shadow: 0 1em 1em -.9em var(--border-color);
-     -moz-box-shadow: 0 1em 1em -.9em var(--border-color);
-          box-shadow: 0 1em 1em -.9em var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+
+  .pure-menu-link {
+    color: var(--body-color);
+  }
 }

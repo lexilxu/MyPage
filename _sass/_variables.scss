@@ -30,41 +30,26 @@
   --body-font-size: 18px;
   --body-line-height: 1.5;
   --body-color: var(--gray-800);
-  --body-bg: #f3f3dc;
+  --body-bg: #fff;
+  color-scheme: light;
 
   --text-font: Times, "Times New Roman", "Free Serif", "Noto Serif", TimesNewRomanPSMT, "Droid Serif";
 
-  --link-color: var(--blue);
-  --link-hover-color: #1c7ed6;
+  --link-color: #256079;
+  --link-hover-color: #173d50;
 
   --heading-color: var(--gray-900);
 
-  --border-color: var(--gray-700);
+  --border-color: #d6e1e6;
   --border-radius: .25rem;
 
   --code-font: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --code-color: var(--grape);
-  --code-bg: #fbf1c7;
+  --code-bg: #f1f5f7;
 
   --spacer: 1rem;
   --spacer-2: calc(var(--spacer) * 1.5);
   --spacer-3: calc(var(--spacer) * 3);
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    --body-color: var(--gray-300);
-    --body-bg: var(--gray-800);
-
-    --heading-color: #fff;
-
-    --link-color: var(--blue-300);
-    --link-hover-color: var(--blue-400);
-
-    --border-color: rgba(255,255,255,.15);
-
-    --code-bg: #282828;
-  }
 }
 
 $sm-width: 35.5rem;
