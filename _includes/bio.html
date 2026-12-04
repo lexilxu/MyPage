@@ -1,0 +1,2 @@
+{% assign bio_page = site.pages | where: "url", "/home/" | first %}
+{{ bio_page.content | markdownify }}
