@@ -2,11 +2,13 @@
 layout: page
 permalink: /contact/
 title: Contact
-
 ---
-- **Email:** [lexilxu@link.cuhk.edu.hk](mailto:lexilxu@link.cuhk.edu.hk)
 
-- **Address:** LSB 143, The Chinese University of Hong Kong, Shatin, N.T.
+**Email**  
+[{{ site.author.email }}](mailto:{{ site.author.email }})
 
-- **Tel:** 3943 1747
-
+**Address**  
+Department of Statistics, University of Washington  
+Padelford Hall, 4110 E Stevens Way NE  
+Box 354322  
+Seattle, WA 98195-4322
